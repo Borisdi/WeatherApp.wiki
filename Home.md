@@ -30,19 +30,16 @@ _Resorts_
 •	Winter Resorts
 
 •	Climate
-
+•	Weather Alerts
 •	For Media
 
 **Written Forecast**
 
 	The written forecast sub-menu should contain the following: Text-field, map, graph.
 There must be a way to easily add a text to this page for the near-future forecast. A map of Bulgaria for the day ahead (or several days ahead) with the possibility to add to this map weather icons based on the synoptic analysis, as well as min/max temperatures for several cities in Bulgaria. The graph should represent a week-ahead weather for Bulgaria with icons and min/max temperatures.
-
 **Weather Maps**
-
 	In this section the user could look at weather maps from several weather models(free).
 There should be static or interactive map from which the user could change the different models and map options (ex. Ground temperature, wind speed, wind direction, humidity, cloud cover, etc.).
 
 **Climate**
-
 	Here there should be climate graphs and climate information about the user`s city or any other city in Bulgaria or the whole country. This section may be expanded locally or globally in the future.
